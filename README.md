@@ -23,19 +23,6 @@ Sou programador e **técnico em Informática**, formado no ensino médio técnic
 
 ---
 
-## 🧭 Meu perfil em um olhar
-
-<!-- ✏️ Ajuste as barras trocando █ (preenchido) e ░ (vazio) -->
-```text
-🧠 Lógica de programação   ██████████████████░░   ponto forte
-➗ Matemática              ██████████████████░░   ponto forte
-⚛️  React / Next.js         ████████░░░░░░░░░░░░   base
-🔌 APIs                    ████████░░░░░░░░░░░░   base
-🐚 Shell Script            ████████░░░░░░░░░░░░   base
-🖥️  Sistemas operacionais   ████████░░░░░░░░░░░░   base
-```
-
----
 
 ## 🛠️ Linguagens e tecnologias
 
