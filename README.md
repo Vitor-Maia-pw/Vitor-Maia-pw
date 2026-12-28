@@ -43,15 +43,9 @@ Sou programador e **técnico em Informática**, formado no ensino médio técnic
 
 ⭐ **Meu projeto principal**, parte do meu TCC no IFMS.
 
-Usa o **canvas do HTML** para gerar imagens parecidas com layouts de sites. Serve para quem quer praticar **HTML e CSS** e para professores que querem criar provas e atividades sem desenhar cada imagem à mão. ⏱️
+Usa o **canvas do HTML** para gerar imagens parecidas com layouts de sites. Serve para quem quer praticar **HTML e CSS** e para professores que querem criar provas e atividades sem desenhar cada imagem à mão. O gerador foi utilizado por mim e meu grupo para a criação da extensão FlexBox Trainer no VS Code. ⏱️
 
 `JavaScript` `HTML Canvas`
-
-### 🧩 [FlexBox Trainer](https://marketplace.visualstudio.com/items?itemName=josebruno10.flexbox-trainer)
-
-Extensão para o **VS Code**, desenvolvida em equipe, para treinar a recriação de layouts em HTML e CSS. Ela gera um desafio, você recria a imagem no código e recebe a precisão do resultado. 💪
-
-`VS Code` `HTML` `CSS Flexbox`
 
 📄 Também escrevemos um artigo sobre o trabalho.
 <!-- ✏️ Quando o artigo estiver disponível, apague esta linha de comentário e a última, e coloque o link:
@@ -83,14 +77,14 @@ Extensão para o **VS Code**, desenvolvida em equipe, para treinar a recriação
 </div>
 
 ---
-
+<!--
 ## 🤝 Vamos conversar?
 
 Curtiu algum projeto, tem uma oportunidade ou quer trocar um desafio de lógica? 🧩 Fala comigo!
 
 <div align="center">
 
-<!--
+
   ✏️ CONTATOS PARA O FUTURO
   Para ativar um deles, recorte a linha para fora deste comentário e troque o texto em MAIÚSCULAS.
 
